@@ -1,0 +1,6 @@
+{
+  "name": "QuadLedger — Student Extracurricular Platform",
+  "description": "Full-stack campus extracurricular management platform for organizing clubs, sports, and events, tracking student participation, managing registrations, and delivering event notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
